@@ -1,0 +1,6 @@
+services:
+  ecommerceretailwithaks:
+    image: ecommerceretailwithaks
+    build:
+      context: .
+      dockerfile: ./Dockerfile
